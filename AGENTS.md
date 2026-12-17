@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - base32(1)-compatible RFC 4648 base32 encoder/decoder
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-base32-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
