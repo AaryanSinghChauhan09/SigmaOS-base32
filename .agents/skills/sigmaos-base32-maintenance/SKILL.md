@@ -1,6 +1,6 @@
 ---
 name: sigmaos-base32-maintenance
-description: Maintain SigmaOS-base32 (system): base32(1)-compatible RFC 4648 base32 encoder/decoder
+description: "Maintain SigmaOS-base32 (system): base32(1)-compatible RFC 4648 base32 encoder/decoder"
 ---
 
 # SigmaOS-base32 Maintenance & Parity Skill
