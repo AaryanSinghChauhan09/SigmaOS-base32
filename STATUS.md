@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  base32
+- Provides:  `base32`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
